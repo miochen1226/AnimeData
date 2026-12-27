@@ -89,6 +89,14 @@
       "cover": "thumbs/psycho_pass_riyu/cover.jpg",
       "source": "shows/psycho_pass_riyu.json",
       "episodeCount": 41
+    },
+    {
+      "id": "jojo_stone_ocean_riyu",
+      "title": "JOJO的奇妙冒險 石之海 P1-P3（JOJO's Bizarre Adventure: Stone Ocean）（4K）【日語】",
+      "titleEn": "JoJo's Bizarre Adventure: Stone Ocean",
+      "cover": "thumbs/jojo_stone_ocean_riyu/cover.jpg",
+      "source": "shows/jojo_stone_ocean_riyu.json",
+      "episodeCount": 38
     }
   ]
 }
