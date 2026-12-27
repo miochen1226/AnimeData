@@ -8,13 +8,21 @@
       "ep": 1,
       "title": "石之海",
       "thumb": "thumbs/jojo_stone_ocean_riyu/ep_001.jpg",
-      "url": "https://xgct-video.bzcdn.net/ee7e3b54-2c35-461d-9c58-ac1365548bee/playlist.m3u8"
+      "url": "https://xgct-video.bzcdn.net/ee7e3b54-2c35-461d-9c58-ac1365548bee/playlist.m3u8",
+      "op": {
+        "start": 302.6,
+        "end": 390.6
+      }
     },
     {
       "ep": 2,
       "title": "石之自由",
       "thumb": "thumbs/jojo_stone_ocean_riyu/ep_002.jpg",
-      "url": "https://xgct-video.bzcdn.net/46954d03-346c-49e0-b72a-bdc684b455f3/playlist.m3u8"
+      "url": "https://xgct-video.bzcdn.net/46954d03-346c-49e0-b72a-bdc684b455f3/playlist.m3u8",
+      "op": {
+        "start": 5.5,
+        "end": 93.5
+      }
     },
     {
       "ep": 3,
@@ -32,13 +40,21 @@
       "ep": 5,
       "title": "愛的囚徒",
       "thumb": "thumbs/jojo_stone_ocean_riyu/ep_005.jpg",
-      "url": "https://xgct-video.bzcdn.net/a9500d18-9970-492f-9fce-f9e985049a4c/playlist.m3u8"
+      "url": "https://xgct-video.bzcdn.net/a9500d18-9970-492f-9fce-f9e985049a4c/playlist.m3u8",
+      "op": {
+        "start": 5.5,
+        "end": 93.5
+      }
     },
     {
       "ep": 6,
       "title": "艾梅斯的貼紙",
       "thumb": "thumbs/jojo_stone_ocean_riyu/ep_006.jpg",
-      "url": "https://xgct-video.bzcdn.net/4dc05f42-54b6-43ad-9894-fb83480e9f2a/playlist.m3u8"
+      "url": "https://xgct-video.bzcdn.net/4dc05f42-54b6-43ad-9894-fb83480e9f2a/playlist.m3u8",
+      "op": {
+        "start": 19.5,
+        "end": 107.5
+      }
     },
     {
       "ep": 7,
@@ -50,187 +66,311 @@
       "ep": 8,
       "title": "幽浮一族",
       "thumb": "thumbs/jojo_stone_ocean_riyu/ep_008.jpg",
-      "url": "https://xgct-video.bzcdn.net/1d75b3d9-e93d-450c-9d54-9a02363706d6/playlist.m3u8"
+      "url": "https://xgct-video.bzcdn.net/1d75b3d9-e93d-450c-9d54-9a02363706d6/playlist.m3u8",
+      "op": {
+        "start": 222.5,
+        "end": 310.5
+      }
     },
     {
       "ep": 9,
       "title": "討債人瑪麗蓮·曼森",
       "thumb": "thumbs/jojo_stone_ocean_riyu/ep_009.jpg",
-      "url": "https://xgct-video.bzcdn.net/6fb8bb27-05cd-4a67-b0cc-759123c97a7b/playlist.m3u8"
+      "url": "https://xgct-video.bzcdn.net/6fb8bb27-05cd-4a67-b0cc-759123c97a7b/playlist.m3u8",
+      "op": {
+        "start": 121.5,
+        "end": 209.5
+      }
     },
     {
       "ep": 10,
       "title": "野人花園行動（向中庭進發！） 其一",
       "thumb": "thumbs/jojo_stone_ocean_riyu/ep_010.jpg",
-      "url": "https://xgct-video.bzcdn.net/3d26d207-885a-46fb-a12c-d0f3085d0c9a/playlist.m3u8"
+      "url": "https://xgct-video.bzcdn.net/3d26d207-885a-46fb-a12c-d0f3085d0c9a/playlist.m3u8",
+      "op": {
+        "start": 58.6,
+        "end": 146.6
+      }
     },
     {
       "ep": 11,
       "title": "野人花園行動（向中庭進發！） 其二",
       "thumb": "thumbs/jojo_stone_ocean_riyu/ep_011.jpg",
-      "url": "https://xgct-video.bzcdn.net/c907432c-fbe4-4def-a116-f633ec4f37c5/playlist.m3u8"
+      "url": "https://xgct-video.bzcdn.net/c907432c-fbe4-4def-a116-f633ec4f37c5/playlist.m3u8",
+      "op": {
+        "start": 41.5,
+        "end": 129.5
+      }
     },
     {
       "ep": 12,
       "title": "集中暴雨警報發佈",
       "thumb": "thumbs/jojo_stone_ocean_riyu/ep_012.jpg",
-      "url": "https://xgct-video.bzcdn.net/a38f0abe-eb04-45be-ad13-d2604efec64e/playlist.m3u8"
+      "url": "https://xgct-video.bzcdn.net/a38f0abe-eb04-45be-ad13-d2604efec64e/playlist.m3u8",
+      "op": {
+        "start": 240.4,
+        "end": 328.4
+      }
     },
     {
       "ep": 13,
       "title": "愛與復仇之親吻 其一",
       "thumb": "thumbs/jojo_stone_ocean_riyu/ep_013.jpg",
-      "url": "https://xgct-video.bzcdn.net/c18e6e6e-c64d-4eac-a495-cae1784b669e/playlist.m3u8"
+      "url": "https://xgct-video.bzcdn.net/c18e6e6e-c64d-4eac-a495-cae1784b669e/playlist.m3u8",
+      "op": {
+        "start": 237.6,
+        "end": 325.6
+      }
     },
     {
       "ep": 14,
       "title": "愛與復仇之親吻 其二",
       "thumb": "thumbs/jojo_stone_ocean_riyu/ep_014.jpg",
-      "url": "https://xgct-video.bzcdn.net/86b25983-7d13-465f-bdea-65e43dac83ed/playlist.m3u8"
+      "url": "https://xgct-video.bzcdn.net/86b25983-7d13-465f-bdea-65e43dac83ed/playlist.m3u8",
+      "op": {
+        "start": 88.5,
+        "end": 176.5
+      }
     },
     {
       "ep": 15,
       "title": "嚴密戒備禁閉牢房",
       "thumb": "thumbs/jojo_stone_ocean_riyu/ep_015.jpg",
-      "url": "https://xgct-video.bzcdn.net/ec662e85-7373-4b74-9066-365b825ddc61/playlist.m3u8"
+      "url": "https://xgct-video.bzcdn.net/ec662e85-7373-4b74-9066-365b825ddc61/playlist.m3u8",
+      "op": {
+        "start": 5.5,
+        "end": 93.5
+      }
     },
     {
       "ep": 16,
       "title": "獄警伍斯伍德的秘密",
       "thumb": "thumbs/jojo_stone_ocean_riyu/ep_016.jpg",
-      "url": "https://xgct-video.bzcdn.net/3880c43f-3ce0-46b7-8275-4d2931f20bd7/playlist.m3u8"
+      "url": "https://xgct-video.bzcdn.net/3880c43f-3ce0-46b7-8275-4d2931f20bd7/playlist.m3u8",
+      "op": {
+        "start": 56.5,
+        "end": 144.5
+      }
     },
     {
       "ep": 17,
       "title": "燃燒吧 龍之夢",
       "thumb": "thumbs/jojo_stone_ocean_riyu/ep_017.jpg",
-      "url": "https://xgct-video.bzcdn.net/bb1cc822-3584-4abe-b96d-0e710d8c5d96/playlist.m3u8"
+      "url": "https://xgct-video.bzcdn.net/bb1cc822-3584-4abe-b96d-0e710d8c5d96/playlist.m3u8",
+      "op": {
+        "start": 205.0,
+        "end": 293.0
+      }
     },
     {
       "ep": 18,
       "title": "燃燒吧 鬥魂駭客",
       "thumb": "thumbs/jojo_stone_ocean_riyu/ep_018.jpg",
-      "url": "https://xgct-video.bzcdn.net/7dcb0a30-988e-442a-a6e5-ca65a923d24a/playlist.m3u8"
+      "url": "https://xgct-video.bzcdn.net/7dcb0a30-988e-442a-a6e5-ca65a923d24a/playlist.m3u8",
+      "op": {
+        "start": 170.5,
+        "end": 258.5
+      }
     },
     {
       "ep": 19,
       "title": "「綠色」的誕生",
       "thumb": "thumbs/jojo_stone_ocean_riyu/ep_019.jpg",
-      "url": "https://xgct-video.bzcdn.net/01787923-5230-4948-88a9-1bf57e1a5ce8/playlist.m3u8"
+      "url": "https://xgct-video.bzcdn.net/01787923-5230-4948-88a9-1bf57e1a5ce8/playlist.m3u8",
+      "op": {
+        "start": 186.4,
+        "end": 274.4
+      }
     },
     {
       "ep": 20,
       "title": "鬥魂駭客—目擊者",
       "thumb": "thumbs/jojo_stone_ocean_riyu/ep_020.jpg",
-      "url": "https://xgct-video.bzcdn.net/14168047-33d8-43e2-b75d-ce69570b2274/playlist.m3u8"
+      "url": "https://xgct-video.bzcdn.net/14168047-33d8-43e2-b75d-ce69570b2274/playlist.m3u8",
+      "op": {
+        "start": 67.4,
+        "end": 155.4
+      }
     },
     {
       "ep": 21,
       "title": "覺醒",
       "thumb": "thumbs/jojo_stone_ocean_riyu/ep_021.jpg",
-      "url": "https://xgct-video.bzcdn.net/e8126fa0-a520-457c-aa4d-357937964919/playlist.m3u8"
+      "url": "https://xgct-video.bzcdn.net/e8126fa0-a520-457c-aa4d-357937964919/playlist.m3u8",
+      "op": {
+        "start": 42.5,
+        "end": 130.5
+      }
     },
     {
       "ep": 22,
       "title": "天堂之時！新月之時！新神父！",
       "thumb": "thumbs/jojo_stone_ocean_riyu/ep_022.jpg",
-      "url": "https://xgct-video.bzcdn.net/28d16aee-47ee-4efc-a865-aeb07081c15e/playlist.m3u8"
+      "url": "https://xgct-video.bzcdn.net/28d16aee-47ee-4efc-a865-aeb07081c15e/playlist.m3u8",
+      "op": {
+        "start": 127.7,
+        "end": 215.7
+      }
     },
     {
       "ep": 23,
       "title": "惡魔枷鎖！",
       "thumb": "thumbs/jojo_stone_ocean_riyu/ep_023.jpg",
-      "url": "https://xgct-video.bzcdn.net/2d018f50-347c-44ba-b7b1-e9096cc569fd/playlist.m3u8"
+      "url": "https://xgct-video.bzcdn.net/2d018f50-347c-44ba-b7b1-e9096cc569fd/playlist.m3u8",
+      "op": {
+        "start": 169.5,
+        "end": 257.5
+      }
     },
     {
       "ep": 24,
       "title": "越獄…",
       "thumb": "thumbs/jojo_stone_ocean_riyu/ep_024.jpg",
-      "url": "https://xgct-video.bzcdn.net/e36bf4c7-3d58-414a-ade7-7cc8c99ebf2f/playlist.m3u8"
+      "url": "https://xgct-video.bzcdn.net/e36bf4c7-3d58-414a-ade7-7cc8c99ebf2f/playlist.m3u8",
+      "op": {
+        "start": 172.5,
+        "end": 260.5
+      }
     },
     {
       "ep": 25,
       "title": "波西米亞狂想曲 其一",
       "thumb": "thumbs/jojo_stone_ocean_riyu/ep_025.jpg",
-      "url": "https://xgct-video.bzcdn.net/1684e01c-4a73-488b-82e7-7f908d7a40e7/playlist.m3u8"
+      "url": "https://xgct-video.bzcdn.net/1684e01c-4a73-488b-82e7-7f908d7a40e7/playlist.m3u8",
+      "op": {
+        "start": 108.5,
+        "end": 196.5
+      }
     },
     {
       "ep": 26,
       "title": "波西米亞狂想曲 其二",
       "thumb": "thumbs/jojo_stone_ocean_riyu/ep_026.jpg",
-      "url": "https://xgct-video.bzcdn.net/f40eb096-b49a-4f55-bb24-224fcc8af42c/playlist.m3u8"
+      "url": "https://xgct-video.bzcdn.net/f40eb096-b49a-4f55-bb24-224fcc8af42c/playlist.m3u8",
+      "op": {
+        "start": 74.5,
+        "end": 162.5
+      }
     },
     {
       "ep": 27,
       "title": "駭飛天外",
       "thumb": "thumbs/jojo_stone_ocean_riyu/ep_027.jpg",
-      "url": "https://xgct-video.bzcdn.net/9d18aac2-4b02-4461-b40a-4fb031613b65/playlist.m3u8"
+      "url": "https://xgct-video.bzcdn.net/9d18aac2-4b02-4461-b40a-4fb031613b65/playlist.m3u8",
+      "op": {
+        "start": 101.5,
+        "end": 189.5
+      }
     },
     {
       "ep": 28,
       "title": "上天堂吧 離新月還有三天",
       "thumb": "thumbs/jojo_stone_ocean_riyu/ep_028.jpg",
-      "url": "https://xgct-video.bzcdn.net/55a047a3-07b4-4112-9eb1-0057af164e66/playlist.m3u8"
+      "url": "https://xgct-video.bzcdn.net/55a047a3-07b4-4112-9eb1-0057af164e66/playlist.m3u8",
+      "op": {
+        "start": 114.5,
+        "end": 202.5
+      }
     },
     {
       "ep": 29,
       "title": "地底世界",
       "thumb": "thumbs/jojo_stone_ocean_riyu/ep_029.jpg",
-      "url": "https://xgct-video.bzcdn.net/06ccea0f-16ab-42cc-a6fb-d966f71d078c/playlist.m3u8"
+      "url": "https://xgct-video.bzcdn.net/06ccea0f-16ab-42cc-a6fb-d966f71d078c/playlist.m3u8",
+      "op": {
+        "start": 196.5,
+        "end": 284.5
+      }
     },
     {
       "ep": 30,
       "title": "狂風暴雨 其一",
       "thumb": "thumbs/jojo_stone_ocean_riyu/ep_030.jpg",
-      "url": "https://xgct-video.bzcdn.net/851f72a4-0954-4979-9962-0c9ea6f02927/playlist.m3u8"
+      "url": "https://xgct-video.bzcdn.net/851f72a4-0954-4979-9962-0c9ea6f02927/playlist.m3u8",
+      "op": {
+        "start": 135.7,
+        "end": 223.7
+      }
     },
     {
       "ep": 31,
       "title": "狂風暴雨 其二",
       "thumb": "thumbs/jojo_stone_ocean_riyu/ep_031.jpg",
-      "url": "https://xgct-video.bzcdn.net/0088f8cd-aae1-4f00-8efc-b00ff166aa6d/playlist.m3u8"
+      "url": "https://xgct-video.bzcdn.net/0088f8cd-aae1-4f00-8efc-b00ff166aa6d/playlist.m3u8",
+      "op": {
+        "start": 5.5,
+        "end": 93.5
+      }
     },
     {
       "ep": 32,
       "title": "狂風暴雨 其三",
       "thumb": "thumbs/jojo_stone_ocean_riyu/ep_032.jpg",
-      "url": "https://xgct-video.bzcdn.net/b89ac91c-781f-46c2-8a28-aa1ea6e95d83/playlist.m3u8"
+      "url": "https://xgct-video.bzcdn.net/b89ac91c-781f-46c2-8a28-aa1ea6e95d83/playlist.m3u8",
+      "op": {
+        "start": 60.5,
+        "end": 148.5
+      }
     },
     {
       "ep": 33,
       "title": "新月的重力",
       "thumb": "thumbs/jojo_stone_ocean_riyu/ep_033.jpg",
-      "url": "https://xgct-video.bzcdn.net/ec47d728-c284-4d35-9689-10220093e225/playlist.m3u8"
+      "url": "https://xgct-video.bzcdn.net/ec47d728-c284-4d35-9689-10220093e225/playlist.m3u8",
+      "op": {
+        "start": 200.5,
+        "end": 288.5
+      }
     },
     {
       "ep": 34,
       "title": "新月 其一",
       "thumb": "thumbs/jojo_stone_ocean_riyu/ep_034.jpg",
-      "url": "https://xgct-video.bzcdn.net/e4d55c22-9168-4647-b6b3-80656c01d945/playlist.m3u8"
+      "url": "https://xgct-video.bzcdn.net/e4d55c22-9168-4647-b6b3-80656c01d945/playlist.m3u8",
+      "op": {
+        "start": 169.5,
+        "end": 257.5
+      }
     },
     {
       "ep": 35,
       "title": "新月 其二",
       "thumb": "thumbs/jojo_stone_ocean_riyu/ep_035.jpg",
-      "url": "https://xgct-video.bzcdn.net/9ca5856f-5f33-460f-9e41-cc74f287238f/playlist.m3u8"
+      "url": "https://xgct-video.bzcdn.net/9ca5856f-5f33-460f-9e41-cc74f287238f/playlist.m3u8",
+      "op": {
+        "start": 186.3,
+        "end": 274.3
+      }
     },
     {
       "ep": 36,
       "title": "天堂製造 其一",
       "thumb": "thumbs/jojo_stone_ocean_riyu/ep_036.jpg",
-      "url": "https://xgct-video.bzcdn.net/b03fb9dd-896a-4ed1-b4aa-8e76d01af413/playlist.m3u8"
+      "url": "https://xgct-video.bzcdn.net/b03fb9dd-896a-4ed1-b4aa-8e76d01af413/playlist.m3u8",
+      "op": {
+        "start": 160.5,
+        "end": 248.5
+      }
     },
     {
       "ep": 37,
       "title": "天堂製造 其二",
       "thumb": "thumbs/jojo_stone_ocean_riyu/ep_037.jpg",
-      "url": "https://xgct-video.bzcdn.net/f82c3c1d-7700-49ed-be66-4de0b15f658a/playlist.m3u8"
+      "url": "https://xgct-video.bzcdn.net/f82c3c1d-7700-49ed-be66-4de0b15f658a/playlist.m3u8",
+      "op": {
+        "start": 126.0,
+        "end": 214.0
+      }
     },
     {
       "ep": 38,
       "title": "美好新世界",
       "thumb": "thumbs/jojo_stone_ocean_riyu/ep_038.jpg",
-      "url": "https://xgct-video.bzcdn.net/ddd53ed0-b792-4133-80e3-bb5e7b40bc3b/playlist.m3u8"
+      "url": "https://xgct-video.bzcdn.net/ddd53ed0-b792-4133-80e3-bb5e7b40bc3b/playlist.m3u8",
+      "op": {
+        "start": 194.2,
+        "end": 282.2
+      }
     }
   ]
 }
